@@ -1,0 +1,30 @@
+CARD BATTLE - playing with a friend on the same Wi-Fi
+=====================================================
+
+1. Copy this whole folder to your friend's PC (both players need the SAME version).
+2. Host: start the game > PLAY WITH A FRIEND > HOST GAME.
+   The big number under "YOUR IP ADDRESS" (for example 192.168.1.23) is the same
+   "IPv4 Address" that the command  ipconfig  shows for your Wi-Fi adapter
+   ("Wireless LAN adapter Wi-Fi").
+   When Windows Firewall asks, tick BOTH "Private networks" and "Public networks"
+   and click "Allow". (Campus, school and cafe Wi-Fi is usually a Public network.)
+3. Friend: PLAY WITH A FRIEND > type that IP in JOIN A GAME > JOIN
+   (or simply click the game under "GAMES FOUND ON YOUR NETWORK").
+4. When the friend shows up on the host screen, the host presses START BATTLE.
+
+If it does not connect:
+- Run "Allow Card Battle in Windows Firewall.bat" as administrator on the host PC.
+  It also removes any "block" rule Windows created if you clicked Cancel or ticked
+  only one box in the firewall prompt.
+- Both PCs must be on the same network (same router / Wi-Fi), and not on a guest
+  network. Many campus / university / cafe / hotel Wi-Fi networks use "client isolation":
+  every PC can reach the internet but PCs cannot reach each other, so no LAN game can
+  connect there. In that case connect BOTH PCs to one phone hotspot (or a home router)
+  and use the IP the host screen shows on that network. Windows "Mobile hotspot"
+  also works: the host turns it on, the friend joins it, and the host IP is usually
+  192.168.137.1.
+- Turn off VPN apps while playing (they can hide the local network).
+- The game uses TCP port 7777 (battle) and UDP port 7778 (finding games).
+
+Controls: drag a card onto the arena (or click a card, then click the arena).
+Keys 1-4 select cards, right-click or Esc cancels, Esc opens the menu, F11 toggles fullscreen.
